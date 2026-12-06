@@ -9,7 +9,7 @@
 <br />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,cs,vue,nextjs,nodejs,azure,py&amp;theme=dark&amp;perline=7" alt="React, C sharp, Vue, Next.js, Node.js, Azure, and Python" width="490" />
+  <img src="https://skillicons.dev/icons?i=react,vue,nextjs,nodejs,azure,cs,py&amp;theme=dark&amp;perline=7" alt="React, C sharp, Vue, Next.js, Node.js, Azure, and Python" width="490" />
 </p>
 <p align="center">
   <img src="./assets/stack-icons/microsoft-sql-server.svg" alt="Microsoft SQL Server" width="60" height="60" />&nbsp;&nbsp;
